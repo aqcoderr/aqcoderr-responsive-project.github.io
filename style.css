@@ -1,3 +1,11 @@
+/* .container {
+    width: 100%;
+    max-width: 1200px;  Katta ekranlarda 1200 pikseldan oshib ketmaydi 
+    margin-left: auto;    Chapdan avtomatik teng bo'sh joy 
+    margin-right:  auto;   O'ngdan avtomatik teng bo'sh joy (Markazga qo'yadi) 
+    padding-left: 20px;   Kichik ekranlarda chetidan yopishib qolmasligi uchun 
+    padding-right: 20px;}*/
+
 *{
     margin: 0;
     padding: 0;
